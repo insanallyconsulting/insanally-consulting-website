@@ -29,6 +29,7 @@
 <meta name="twitter:image" content="https://www.insanallyconsulting.com/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css?v=20261128">
+<link rel="stylesheet" href="modern.css?v=20261224">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -140,7 +141,7 @@
   </div>
 </header>
 
-<section class="hero about-hero">
+<section class="hero split">
   <div class="wrap">
     <div class="hero-copy">
       <span class="service-kind">Get chosen</span>
@@ -151,12 +152,13 @@
         <a href="/services" class="btn btn-ghost">All services</a>
       </div>
     </div>
+    <div class="hero-visual anim"><div class="stage stage--brand" role="img" aria-label="A menu and two sides of a business card in one matching brand"><div class="piece p-menu">Menu<span></span><span></span><span></span><span></span><span></span><span></span></div><div class="piece p-back">Your Name<small>Owner, Your Bakery<br>yourbakery.example</small></div><div class="piece p-card">Your<br>Bakery</div></div><p class="mock-caption">Illustration: menu and business cards in one brand</p></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head section-head--story">
       <h2>Good print still wins customers</h2>
       <p>A business card is often the one thing a customer keeps. A sign is what people see when they drive by. A flyer or menu is what they hold in their hands before deciding.</p>
       <p>Each piece is designed around your brand and your message, so the important details stand out. Every file is delivered print-ready, with the right size, bleed and colour settings, so you can send it straight to any printer.</p>
@@ -172,7 +174,7 @@
     </div>
     <div class="service-list">
 
-      <div class="service-row">
+      <div class="service-row show">
         <div class="service-label">
           <span class="service-kind">Print</span>
           <h3>Business Cards</h3>
@@ -189,7 +191,7 @@
         </div>
       </div>
 
-      <div class="service-row">
+      <div class="service-row show">
         <div class="service-label">
           <span class="service-kind">Print</span>
           <h3>Banners &amp; Signage</h3>
@@ -205,7 +207,7 @@
         </div>
       </div>
 
-      <div class="service-row">
+      <div class="service-row show">
         <div class="service-label">
           <span class="service-kind">Print</span>
           <h3>Flyers &amp; Marketing Print</h3>
@@ -221,7 +223,7 @@
         </div>
       </div>
 
-      <div class="service-row">
+      <div class="service-row show">
         <div class="service-label">
           <span class="service-kind">Print</span>
           <h3>Menus</h3>
@@ -246,17 +248,46 @@
     <div class="section-head">
       <h2>How it works</h2>
     </div>
-    <div class="trait-list">
-      <p><strong>Discovery call.</strong> A short conversation about your business, your customers and what you need. No preparation needed.</p>
-      <p><strong>A look at where you stand.</strong> A look at your current materials and brand, so every piece fits together.</p>
-      <p><strong>Proposal.</strong> A clear recommendation with pricing, matched to what your business needs right now.</p>
-      <p><strong>The work gets done.</strong> With clear check-ins along the way, so you always know what's happening next.</p>
+    <div class="route">
+      <div class="route-line"></div>
+      <div class="route-col">
+        <div class="route-top" style="grid-column:1"></div>
+        <div class="route-marker-row" style="grid-column:1"><span class="route-marker">1</span></div>
+        <div class="route-bottom" style="grid-column:1">
+          <h3>Discovery call</h3>
+          <p>A short conversation about your business, your customers and what you need. No preparation needed.</p>
+        </div>
+      </div>
+      <div class="route-col">
+        <div class="route-top" style="grid-column:2">
+          <h3>A look at where you stand</h3>
+          <p>A look at your current materials and brand, so every piece fits together.</p>
+        </div>
+        <div class="route-marker-row" style="grid-column:2"><span class="route-marker">2</span></div>
+        <div class="route-bottom" style="grid-column:2"></div>
+      </div>
+      <div class="route-col">
+        <div class="route-top" style="grid-column:3"></div>
+        <div class="route-marker-row" style="grid-column:3"><span class="route-marker">3</span></div>
+        <div class="route-bottom" style="grid-column:3">
+          <h3>Proposal</h3>
+          <p>A clear recommendation with pricing, matched to what your business needs right now.</p>
+        </div>
+      </div>
+      <div class="route-col">
+        <div class="route-top" style="grid-column:4">
+          <h3>The work gets done</h3>
+          <p>With clear check-ins along the way, so you always know what's happening next.</p>
+        </div>
+        <div class="route-marker-row" style="grid-column:4"><span class="route-marker">4</span></div>
+        <div class="route-bottom" style="grid-column:4"></div>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="alt">
-  <div class="wrap">
+  <div class="wrap faq-split">
     <div class="section-head">
       <h2>Common questions</h2>
     </div>
@@ -281,13 +312,15 @@
   </div>
 </section>
 
-<section>
-  <div class="wrap closing-note">
-    <h2>Need something designed for print?</h2>
-    <p>Tell me what you need on a short discovery call, and you'll get a clear proposal for the work.</p>
-    <a href="/contact" class="btn btn-primary">Book a discovery call</a>
+<div class="local-strip">
+  <div class="wrap local-strip-inner">
+    <div>
+      <h2>Need something designed for print?</h2>
+      <p>Tell me what you need on a short discovery call, and you'll get a clear proposal for the work.</p>
+    </div>
+    <a href="/contact" class="btn btn-primary local-strip-btn">Book a discovery call</a>
   </div>
-</section>
+</div>
 
 <footer class="site">
   <div class="wrap">
@@ -309,5 +342,6 @@
 </footer>
 
 <script src="nav.js?v=20261128"></script>
+<script src="motion.js?v=20261224"></script>
 </body>
 </html>

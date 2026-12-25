@@ -29,6 +29,7 @@
 <meta name="twitter:image" content="https://www.insanallyconsulting.com/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css?v=20261128">
+<link rel="stylesheet" href="modern.css?v=20261224">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,7 +115,7 @@
   </div>
 </header>
 
-<section class="hero about-hero">
+<section class="hero split">
   <div class="wrap">
     <div class="hero-copy">
       <span class="service-kind">Look current</span>
@@ -125,12 +126,18 @@
         <a href="/services" class="btn btn-ghost">All services</a>
       </div>
     </div>
+    <div class="hero-visual anim"><div class="stage stage--web"><div class="compare">
+          <div class="site-mock new" aria-hidden="true"><div class="n-nav"><span>Your Bakery</span><em>Order</em></div><div class="n-hero"><svg viewBox="0 0 150 150"><path d="M18 150V72C2 60 8 26 40 26c8-16 62-16 70 0 32 0 38 34 22 46v78z" fill="#F3C57F"/><path d="M30 150V68C18 58 24 38 46 39c10-14 48-14 58 0 22-1 28 19 16 29v82z" fill="#FBE3B5"/><path d="M52 78l14 16M74 74l14 16M52 108l14 16M74 104l14 16" stroke="#D99A4E" stroke-width="6" stroke-linecap="round"/></svg><div>Baked fresh<br>every morning</div></div><div class="n-foot"><span>Bread</span><span>Pastries</span><span>Cakes</span></div></div>
+          <div class="site-mock old" aria-hidden="true"><div class="o-top">~ WELCOME TO YOUR BAKERY ~</div><div class="o-nav">Home | Products | Links | Guestbook | Contact Us</div><div class="o-body"><div class="o-side">Bread<br>Pies<br>Cakes<br>Hours<br>Map</div><div><p class="o-red">** NEW SITE COMING SOON!! **</p><p>Click on a link to the left to see our products. Please call for prices as this page may be out of date.</p><p>Holiday hours 2014: closed Monday.</p><p>Best viewed on a desktop computer.</p></div></div></div>
+          <span class="grip" aria-hidden="true"><svg viewBox="0 0 46 46"><path d="M18 16l-7 7 7 7M28 16l7 7-7 7" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <input type="range" min="4" max="96" value="50" aria-label="Compare a dated website with a refreshed one">
+        </div></div><p class="mock-caption">Illustration: drag to compare before and after</p></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head section-head--story">
       <h2>Why your website needs attention</h2>
       <p>Before most customers call, they look you up. What they find on your website (how it looks, whether the information is right, how easy it is to use on a phone) shapes whether they reach out or move on.</p>
       <p>Websites also drift out of date. Hours change, services change, staff and prices change, and small things break over time. Website Services cover both: a revamp when your site needs a fresh start, and regular check-ups so it stays accurate.</p>
@@ -169,7 +176,7 @@
 
     <div class="service-list">
 
-      <div class="service-row">
+      <div class="service-row show">
         <div class="service-label">
           <span class="service-kind">One-time project</span>
           <h3>Website Revamp</h3>
@@ -187,7 +194,7 @@
         </div>
       </div>
 
-      <div class="service-row">
+      <div class="service-row show">
         <div class="service-label">
           <span class="service-kind">Every 6 months</span>
           <h3>Website Maintenance</h3>
@@ -216,17 +223,46 @@
     <div class="section-head">
       <h2>How it works</h2>
     </div>
-    <div class="trait-list">
-      <p><strong>Discovery call.</strong> A short conversation about your business, your customers and what you need. No preparation needed, but having your website link handy helps.</p>
-      <p><strong>A look at where you stand.</strong> A review of your current website: how it looks, what's out of date, what's hard to find and how it works on phones.</p>
-      <p><strong>Proposal.</strong> A clear recommendation with pricing, matched to what your business needs right now.</p>
-      <p><strong>The work gets done.</strong> With clear check-ins along the way, so you always know what's happening next.</p>
+    <div class="route">
+      <div class="route-line"></div>
+      <div class="route-col">
+        <div class="route-top" style="grid-column:1"></div>
+        <div class="route-marker-row" style="grid-column:1"><span class="route-marker">1</span></div>
+        <div class="route-bottom" style="grid-column:1">
+          <h3>Discovery call</h3>
+          <p>A short conversation about your business, your customers and what you need. No preparation needed, but having your website link handy helps.</p>
+        </div>
+      </div>
+      <div class="route-col">
+        <div class="route-top" style="grid-column:2">
+          <h3>A look at where you stand</h3>
+          <p>A review of your current website: how it looks, what's out of date, what's hard to find and how it works on phones.</p>
+        </div>
+        <div class="route-marker-row" style="grid-column:2"><span class="route-marker">2</span></div>
+        <div class="route-bottom" style="grid-column:2"></div>
+      </div>
+      <div class="route-col">
+        <div class="route-top" style="grid-column:3"></div>
+        <div class="route-marker-row" style="grid-column:3"><span class="route-marker">3</span></div>
+        <div class="route-bottom" style="grid-column:3">
+          <h3>Proposal</h3>
+          <p>A clear recommendation with pricing, matched to what your business needs right now.</p>
+        </div>
+      </div>
+      <div class="route-col">
+        <div class="route-top" style="grid-column:4">
+          <h3>The work gets done</h3>
+          <p>With clear check-ins along the way, so you always know what's happening next.</p>
+        </div>
+        <div class="route-marker-row" style="grid-column:4"><span class="route-marker">4</span></div>
+        <div class="route-bottom" style="grid-column:4"></div>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="alt">
-  <div class="wrap">
+  <div class="wrap faq-split">
     <div class="section-head">
       <h2>Common questions</h2>
     </div>
@@ -251,13 +287,15 @@
   </div>
 </section>
 
-<section>
-  <div class="wrap closing-note">
-    <h2>Is your website due for a refresh?</h2>
-    <p>A short discovery call is the best place to start: we'll take a look at your site together and talk through what it needs.</p>
-    <a href="/contact" class="btn btn-primary">Book a discovery call</a>
+<div class="local-strip">
+  <div class="wrap local-strip-inner">
+    <div>
+      <h2>Is your website due for a refresh?</h2>
+      <p>A short discovery call is the best place to start: we'll take a look at your site together and talk through what it needs.</p>
+    </div>
+    <a href="/contact" class="btn btn-primary local-strip-btn">Book a discovery call</a>
   </div>
-</section>
+</div>
 
 <footer class="site">
   <div class="wrap">
@@ -279,5 +317,6 @@
 </footer>
 
 <script src="nav.js?v=20261128"></script>
+<script src="motion.js?v=20261224"></script>
 </body>
 </html>

@@ -1,12 +1,14 @@
-// Homepage motion. The page is complete without this file.
+// Motion for every page. The site is complete without this file.
 (function () {
   var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Drag to compare (works with mouse, touch and arrow keys)
-  var box = document.querySelector('.compare');
-  var range = box && box.querySelector('input');
-  function setX(v) { box.style.setProperty('--x', v + '%'); }
-  if (range) range.addEventListener('input', function () { setX(range.value); });
+  var boxes = document.querySelectorAll('.compare');
+  function setX(box, v) { box.style.setProperty('--x', v + '%'); }
+  boxes.forEach(function (box) {
+    var range = box.querySelector('input');
+    range.addEventListener('input', function () { setX(box, range.value); });
+  });
 
   if (calm || !('IntersectionObserver' in window)) return;
   document.documentElement.classList.add('js');
@@ -17,21 +19,22 @@
       if (!i.isIntersecting) return;
       i.target.classList.add('in');
       seen.unobserve(i.target);
-      if (box && i.target.contains(box)) sweep();
+      var box = i.target.querySelector('.compare');
+      if (box) sweep(box);
     });
   }, { threshold: 0.25 });
-  document.querySelectorAll('.show, .work, .route').forEach(function (el) { seen.observe(el); });
+  document.querySelectorAll('.show, .anim, .route').forEach(function (el) { seen.observe(el); });
 
   // Slide the comparison once so people see that it moves
-  function sweep() {
-    var start = performance.now(), touched = false;
+  function sweep(box) {
+    var range = box.querySelector('input'), start = performance.now(), touched = false;
     range.addEventListener('pointerdown', function () { touched = true; }, { once: true });
     range.addEventListener('keydown', function () { touched = true; }, { once: true });
     (function step(now) {
       if (touched) return;
       var t = Math.min(1, Math.max(0, (now - start) / 1800));
       var v = 50 + 34 * Math.sin(t * Math.PI * 2) * (1 - t * 0.4);
-      range.value = t === 1 ? 50 : v; setX(range.value);
+      range.value = t === 1 ? 50 : v; setX(box, range.value);
       if (t < 1) requestAnimationFrame(step);
     })(start);
   }

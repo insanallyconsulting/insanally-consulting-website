@@ -29,6 +29,7 @@
 <meta name="twitter:image" content="https://www.insanallyconsulting.com/og-image.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css?v=20261128">
+<link rel="stylesheet" href="modern.css?v=20261224">
 </head>
 <body>
 
@@ -49,19 +50,27 @@
   </div>
 </header>
 
-<section class="hero about-hero">
+<section class="hero split split--contact">
   <div class="wrap">
     <div class="hero-copy">
       <h1>Tell us a bit about your business.</h1>
       <p class="lede">A short discovery call is the first step for every engagement, whether it's SEO, your website or branding: no obligation, just a clear conversation about where your business stands and where the opportunities are.</p>
+      <dl class="info-specs">
+          <div class="spec">
+            <dt>Response time</dt>
+            <dd>Typically within one business day.</dd>
+          </div>
+          <div class="spec">
+            <dt>Service area</dt>
+            <dd>Businesses across the Greater Toronto Area and beyond.</dd>
+          </div>
+          <div class="spec">
+            <dt>Before the call</dt>
+            <dd>No preparation needed: just come ready to talk about your business. If it's about your website, having the link handy helps.</dd>
+          </div>
+        </dl>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="contact-layout">
-
+    <div class="hero-visual">
       <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="e18fef1e-8642-4220-8943-3c7049623629">
         <input type="hidden" name="subject" value="New inquiry from insanallyconsulting.com">
@@ -90,24 +99,6 @@
         <p class="form-success" id="form-success" role="status">Thanks for reaching out. Your message is on its way, and I typically respond within one business day.</p>
         <p class="form-error" id="form-error" role="alert">Something went wrong sending your message. Please try again, or email <a href="mailto:insanally.consulting@gmail.com">insanally.consulting@gmail.com</a> directly.</p>
       </form>
-
-      <div class="contact-info">
-        <dl class="info-specs">
-          <div class="spec">
-            <dt>Response time</dt>
-            <dd>Typically within one business day.</dd>
-          </div>
-          <div class="spec">
-            <dt>Service area</dt>
-            <dd>Businesses across the Greater Toronto Area and beyond.</dd>
-          </div>
-          <div class="spec">
-            <dt>Before the call</dt>
-            <dd>No preparation needed: just come ready to talk about your business. If it's about your website, having the link handy helps.</dd>
-          </div>
-        </dl>
-      </div>
-
     </div>
   </div>
 </section>
@@ -132,6 +123,7 @@
 </footer>
 
 <script src="nav.js?v=20261128"></script>
+<script src="motion.js?v=20261224"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   var form = document.getElementById('contact-form');
